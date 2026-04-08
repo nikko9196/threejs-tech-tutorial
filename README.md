@@ -1,4 +1,5 @@
 # THREE.JS TUTORIAL DEMOS
+![Screenshot of Demo 4 with Psyduck 3D Model](public/thumbnails/Three.js-tutorial-demo-4a.png)
 
 ## Introduction
 
@@ -62,5 +63,4 @@ The following 3D models are used in this project and require to credit the autho
 ---
 
 ![Screenshot of Demo 2 with Stateful Rotating Boxes](public/thumbnails/Three.js-tutorial-demo-2.png)
-![Screenshot of Demo 4 with Psyduck 3D Model](public/thumbnails/Three.js-tutorial-demo-4a.png)
 ![Screenshot of Demo 4 with Snorlax In PokeBall 3D Model](public/thumbnails/Three.js-tutorial-demo-4b.png)
