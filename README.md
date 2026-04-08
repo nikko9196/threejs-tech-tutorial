@@ -1,16 +1,66 @@
-# React + Vite
+# THREE.JS TUTORIAL DEMOS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Introduction
 
-Currently, two official plugins are available:
+This project is a technical tutorial demonstrating how to use the Three.js library with React Three Fiber (R3F).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The goal of this project is to help developers understand the fundamentals of 3D rendering in React, from basic concepts to more advanced interactions and model loading.
 
-## React Compiler
+**The app includes:**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Five interactive demos that progressively introduce key Three.js and R3F concepts, from basic scene setup to advanced interactions with external 3D models.
+- Well-commented code in each demo to clearly explain the logic and implementation steps.
+- Three `.glb` 3D model files located in the `public/models` folder, which can be used for experimenting with model loading (especially in Demo 4 and Demo 5).
 
-## Expanding the ESLint configuration
+## Demos:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The tech tutorial includes the following demos:
+
+- **Demo 1 - Rotating Cube:**
+  This demo introduces the basic structure of a 3D scene and a simple animation loop.
+- **Demo 2 - Stateful Boxes:**
+  This demo demonstrates how to add simple interaction, reuse a component, and examine local state of 3D objects.
+- **Demo 3 - Interactive Cube:**
+  This demo introduces OrbitControls for navigating and interacting with the 3D scene.
+- **Demo 4 - 3D Model:**
+  This demo demonstrates how to load an external 3D model using the useGLTF hook.
+- **Demo 5 - Advanced 3D:**
+  This advanced demo shows an advanced interaction where a 3D eye model follows the mouse pointer.
+
+## Getting Started:
+
+1. Clone the repository: `git clone https://github.com/UOA-CS732-S1-2026/cs732-tech-tutorial-nikko9196-1.git`
+2. Navigate to the project folder: `cd cs732-tech-tutorial-nikko9196-1`
+3. Install dependencies: `npm install` or `npm i`
+4. Run the development server: `npm run dev`
+5. Open the app in your browser: Eg. In this case, it can be `http://localhost:5173/`
+
+## NOTE:
+
+- This project is intended for educational purposes.
+- The demos are presented in sequence in the tutorial video, as each demo gradually builds on concepts introduced in the previous ones. However, each demo is self-contained and can still be explored independently. Developers can run and study any demo separately, as each file includes detailed comments explaining the key steps and implementation logic.
+- Demo 1 includes two `.jsx` files demonstrating the difference between using raw Three.js and React Three Fiber (R3F) in a React environment. These files allow developers to compare the traditional Three.js setup with the simplified approach provided by R3F.
+- Developers can experiment with loading other 3D models in Demo 4 or Demo 5. A large collection of models can be found on: https://sketchfab.com/
+  Please note that when using models from external sources, always check the model’s licensing information and remember to properly credit the original creator.
+
+## External Resources:
+
+The following resources were used for learning and reference:
+
+- Three.js Documentation: https://threejs.org/docs/
+- React Three Fiber Documentation: https://docs.pmnd.rs/react-three-fiber
+- Drei Documentation: https://docs.pmnd.rs/drei
+
+## Credits:
+
+The following 3D models are used in this project and require to credit the authors:
+
+- "Psyduck (싸이덕)" (https://skfb.ly/oRFys) by Saksham Tale is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+- "Snorlax in a pokeball" (https://skfb.ly/o9Bpo) by NikkitaFTW is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+- "EYE" (https://skfb.ly/oCvFz) by tejincross is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+---
+
+![Screenshot of Demo 2 with Stateful Rotating Boxes](Three.js-tutorial-demo-2.png)
+![Screenshot of Demo 4 with Psyduck 3D Model](Three.js-tutorial-demo-4a.png)
+![Screenshot of Demo 4 with Snorlax In PokeBall 3D Model](/Three.js-tutorial-demo-4b.png)

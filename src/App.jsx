@@ -29,9 +29,9 @@ export default function App() {
   const demoDescription = {
     1: "This demo introduces the basic structure of a 3D scene and a simple animation loop.",
     2: "This demo demonstrates how to add simple interaction, reuse a component, and examine local state of 3D objects: Hover over a box to change its colour, and click it to scale it up.",
-    3: "This demo introduces OrbitControls for navigating and interacting with the 3D scene: Use your mouse to rotate or zoom in/out the cube.",
-    4: "This demo demonstrates how to load an external 3D model using the useGLTF hook: Use your mouse to rotate or zoom in/out the model or pan the view.",
-    5: "This advanced demo shows a 3D eye following the mouse pointer.",
+    3: "This demo introduces OrbitControls for navigating and interacting with the 3D scene: Use the left mouse button to rotate the cube, and the mouse scroll wheel to zoom in or out.",
+    4: "This demo demonstrates how to load an external 3D model using the useGLTF hook: Use the left mouse button to rotate the model, the right mouse button to pan the view, and the mouse scroll wheel to zoom in or out.",
+    5: "This advanced demo shows a 3D eye following the mouse pointer. You can use the mouse scroll wheel to zoom in or out.",
   };
 
   return (
