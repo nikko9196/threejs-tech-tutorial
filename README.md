@@ -44,7 +44,7 @@ The tech tutorial includes the following demos:
 - This project is intended for educational purposes.
 - The demos are presented in sequence in the tutorial video, as each demo gradually builds on concepts introduced in the previous ones. However, each demo is self-contained and can still be explored independently. Developers can run and study any demo separately, as each file includes detailed comments explaining the key steps and implementation logic.
 - Demo 1 includes two `.jsx` files demonstrating the difference between using raw Three.js and React Three Fiber (R3F) in a React environment. These files allow developers to compare the traditional Three.js setup with the simplified approach provided by R3F.
-- Developers can experiment with loading other 3D models in Demo 4 or Demo 5. A large collection of models can be found on: https://sketchfab.com/
+- Developers can experiment with loading other 3D models in Demo 4 or Demo 5. A large collection of models can be found on: https://sketchfab.com/<br>
   Please note that when using models from external sources, always check the model’s licensing information and remember to properly credit the original creator.
 - Different 3D models may have different coordinate orientations depending on how they were created or exported (e.g., from Blender or Maya). As a result, some models may appear rotated or facing the wrong direction when loaded. You may need to manually adjust the model’s rotation (e.g., `rotation={[0, Math.PI, 0]}`) to align it correctly in the scene.
 
