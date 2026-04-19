@@ -33,11 +33,13 @@ The tech tutorial includes the following demos:
 
 ## Getting Started:
 
+To set up and run this project locally, follow the steps below:
+
 1. Clone the repository: `git clone https://github.com/UOA-CS732-S1-2026/cs732-tech-tutorial-nikko9196-1.git`
 2. Navigate to the project folder: `cd cs732-tech-tutorial-nikko9196-1`
 3. Install dependencies: `npm install` or `npm i`
 4. Run the development server: `npm run dev`
-5. Open the app in your browser: Eg. In this case, it can be `http://localhost:5173/`
+5. Open the app in your browser: For example, in this case, it can be `http://localhost:5173/`
 
 ## NOTE:
 
