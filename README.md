@@ -6,6 +6,8 @@
 
 This project is a technical tutorial demonstrating how to use the Three.js library with React Three Fiber (R3F).
 
+Three.js is a JavaScript library that simplifies working with WebGL by providing higher-level abstractions for creating 3D scenes. React Three Fiber (R3F) is a React renderer for Three.js that allows developers to build and manage 3D scenes using React components and hooks.
+
 The goal of this project is to help developers understand the fundamentals of 3D rendering in React, from basic concepts to more advanced interactions and model loading.
 
 **The app includes:**
